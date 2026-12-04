@@ -1,15 +1,15 @@
 :root {
   --bg-a: #000000;
-  --bg-b: #080012;
-  --surface-1: #0f031a;
-  --surface-2: #140526;
-  --stroke: rgba(145, 51, 255, 0.22);
-  --purple-700: #7b24e0;
-  --purple-600: #9133ff;
-  --purple-500: #c285ff;
-  --purple-300: #e0c2ff;
+  --bg-b: #0d0b07;
+  --surface-1: #151515;
+  --surface-2: #212121;
+  --stroke: rgba(217, 170, 63, 0.22);
+  --gold-700: #9f6f2d;
+  --gold-600: #d9aa3f;
+  --gold-500: #e8c468;
+  --gold-300: #f4e287;
   --text-900: #ffffff;
-  --text-700: #b0a2c7;
+  --text-700: #aeaeae;
   --white: #ffffff;
 }
 
@@ -39,10 +39,10 @@ body::before {
   position: fixed;
   inset: 0;
   background: linear-gradient(115deg,
-      rgba(145, 51, 255, 0.04),
+      rgba(217, 170, 63, 0.04),
       transparent 36%,
       transparent 64%,
-      rgba(145, 51, 255, 0.03));
+      rgba(217, 170, 63, 0.03));
   pointer-events: none;
 }
 
@@ -52,7 +52,7 @@ body::before {
   width: 560px;
   height: 560px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(145, 51, 255, 0.25), transparent 70%);
+  background: radial-gradient(circle, rgba(217, 170, 63, 0.25), transparent 70%);
   top: -190px;
   right: -140px;
   pointer-events: none;
@@ -76,8 +76,8 @@ body::before {
 
 .card {
   background: linear-gradient(145deg,
-      rgba(20, 5, 38, 0.9),
-      rgba(15, 3, 26, 0.94));
+      rgba(26, 24, 20, 0.9),
+      rgba(16, 15, 13, 0.94));
   border: 1px solid var(--stroke);
   border-radius: 24px;
   box-shadow:
@@ -97,8 +97,8 @@ body::before {
   font-size: clamp(34px, 7vw, 46px);
   line-height: 0.95;
   letter-spacing: 0.7px;
-  color: var(--purple-500);
-  text-shadow: 0 0 18px rgba(145, 51, 255, 0.28);
+  color: var(--gold-500);
+  text-shadow: 0 0 18px rgba(217, 170, 63, 0.28);
 }
 
 .accent-text {
@@ -121,8 +121,8 @@ body::before {
   width: 100%;
   height: 52px;
   border-radius: 14px;
-  border: 1px solid rgba(145, 51, 255, 0.22);
-  background: rgba(10, 2, 20, 0.9);
+  border: 1px solid rgba(217, 170, 63, 0.22);
+  background: rgba(12, 11, 9, 0.9);
   padding: 0 14px;
   font-size: 15px;
   color: var(--text-900);
@@ -134,13 +134,13 @@ body::before {
 }
 
 .modern-input:focus {
-  border-color: var(--purple-500);
-  background: rgba(15, 3, 30, 0.98);
-  box-shadow: 0 0 0 4px rgba(145, 51, 255, 0.16);
+  border-color: var(--gold-500);
+  background: rgba(18, 16, 12, 0.98);
+  box-shadow: 0 0 0 4px rgba(217, 170, 63, 0.16);
 }
 
 .modern-input::placeholder {
-  color: #6a5a80;
+  color: #6e6e6e;
 }
 
 .cta-button {
@@ -148,8 +148,8 @@ body::before {
   min-height: 56px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(140deg, var(--purple-700), var(--purple-600));
-  color: #ffffff;
+  background: linear-gradient(140deg, var(--gold-300), var(--gold-600) 55%, var(--gold-700));
+  color: #141414;
   font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 17px;
@@ -160,7 +160,7 @@ body::before {
   align-items: center;
   gap: 10px;
   box-shadow:
-    0 14px 30px rgba(145, 51, 255, 0.3),
+    0 14px 30px rgba(217, 170, 63, 0.3),
     inset 0 -2px 0 rgba(0, 0, 0, 0.18);
   transition:
     transform 0.18s ease,
@@ -173,8 +173,8 @@ body::before {
   transform: translateY(-1px);
   filter: brightness(1.06);
   box-shadow:
-    0 18px 32px rgba(145, 51, 255, 0.34),
-    0 0 22px rgba(145, 51, 255, 0.2);
+    0 18px 32px rgba(217, 170, 63, 0.34),
+    0 0 22px rgba(217, 170, 63, 0.2);
 }
 
 .cta-button:active {
@@ -199,12 +199,12 @@ body::before {
   font-size: 13px;
   font-weight: 600;
   color: var(--text-700);
-  background: rgba(145, 51, 255, 0.1);
-  border: 1px solid rgba(145, 51, 255, 0.22);
+  background: rgba(217, 170, 63, 0.1);
+  border: 1px solid rgba(217, 170, 63, 0.22);
 }
 
 .badge span {
-  color: var(--purple-700);
+  color: var(--gold-600);
 }
 
 .divider {
@@ -212,7 +212,7 @@ body::before {
   height: 1px;
   background: linear-gradient(90deg,
       transparent,
-      rgba(145, 51, 255, 0.38),
+      rgba(217, 170, 63, 0.38),
       transparent);
   margin: 14px 0 12px;
 }
@@ -273,8 +273,8 @@ body {
 .testimonials {
   margin-top: 18px;
   background: linear-gradient(145deg,
-      rgba(20, 5, 38, 0.9),
-      rgba(15, 3, 26, 0.94));
+      rgba(26, 24, 20, 0.9),
+      rgba(16, 15, 13, 0.94));
   border: 1px solid var(--stroke);
   border-radius: 18px;
   box-shadow:
@@ -286,7 +286,7 @@ body {
 .rating-header {
   text-align: center;
   padding-bottom: 10px;
-  border-bottom: 1px solid rgba(145, 51, 255, 0.14);
+  border-bottom: 1px solid rgba(217, 170, 63, 0.14);
   margin-bottom: 10px;
 }
 
@@ -301,13 +301,13 @@ body {
 .stars {
   display: inline-flex;
   gap: 2px;
-  background: #7b24e0;
+  background: var(--gold-600);
   padding: 3px 5px;
   border-radius: 3px;
 }
 
 .stars .star {
-  color: #ffffff;
+  color: #141414;
   font-size: 12px;
   line-height: 1;
 }
@@ -335,8 +335,8 @@ body {
 .testimonial {
   flex: 0 0 100%;
   width: 100%;
-  background: rgba(10, 2, 20, 0.6);
-  border: 1px solid rgba(145, 51, 255, 0.14);
+  background: rgba(12, 11, 9, 0.6);
+  border: 1px solid rgba(217, 170, 63, 0.14);
   border-radius: 12px;
   padding: 10px 12px;
 }
@@ -352,8 +352,8 @@ body {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: linear-gradient(140deg, var(--purple-700), var(--purple-600));
-  color: #ffffff;
+  background: linear-gradient(140deg, var(--gold-300), var(--gold-600) 55%, var(--gold-700));
+  color: #141414;
   font-family: 'Poppins', sans-serif;
   font-weight: 700;
   font-size: 11px;
@@ -376,7 +376,7 @@ body {
 }
 
 .t-stars {
-  color: #c285ff;
+  color: var(--gold-500);
   font-size: 10px;
   letter-spacing: 1px;
 }
@@ -397,14 +397,14 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
-  background-color: #05010a;
-  background-image: linear-gradient(140deg, #100320, #05010a);
-  border: 1px solid rgba(145, 51, 255, 0.5);
+  background-color: #090909;
+  background-image: linear-gradient(140deg, #1a160d, #090909);
+  border: 1px solid rgba(217, 170, 63, 0.5);
   border-radius: 14px;
   padding: 12px 14px;
   box-shadow:
     0 18px 36px rgba(0, 0, 0, 0.7),
-    0 0 22px rgba(145, 51, 255, 0.25);
+    0 0 22px rgba(217, 170, 63, 0.25);
   max-width: 300px;
   transform: translateX(-120%);
   opacity: 0;
@@ -435,7 +435,7 @@ body {
   font-family: 'Poppins', sans-serif;
   font-size: 11px;
   font-weight: 700;
-  color: var(--purple-500);
+  color: var(--gold-500);
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
@@ -447,7 +447,7 @@ body {
 }
 
 .win-amount {
-  color: var(--purple-500);
+  color: var(--gold-500);
 }
 
 .win-meta {
