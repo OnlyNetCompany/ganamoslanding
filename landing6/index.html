@@ -286,55 +286,6 @@
       setInterval(showNextWin, 5000);
     </script>
 
-    <!--
-      CTA split: the embeds share a global init guard, so only one can load per page.
-      Every page load gets the next number from the counter Worker (counter-worker/)
-      and loads script A or B by parity, so the same browser can get either one.
-      If the counter fails or is slow, a random pick is used instead.
-    -->
-    <script>
-      (function () {
-        var COUNTER_URL = 'https://ganamos-split-counter.usuarioserver000.workers.dev/next/landing6';
-        var TIMEOUT_MS = 2500;
-        var SCRIPTS = [
-          'https://app.onlyganamos.app/embed/60558842-dad4-4781-8f55-65eaa428278e.js',
-          'https://app.meteoro.develar.app/embed/c078a23d-56a2-4fae-b13a-f30ae9028774.js',
-        ];
-        var loaded = false;
-
-        function load(index) {
-          if (loaded) return;
-          loaded = true;
-          var script = document.createElement('script');
-          script.src = SCRIPTS[index];
-          script.async = true;
-          script.setAttribute('data-cta-mode', 'solo-logica');
-          document.body.appendChild(script);
-        }
-
-        function randomIndex() {
-          return Math.random() < 0.5 ? 0 : 1;
-        }
-
-        var timer = setTimeout(function () {
-          load(randomIndex());
-        }, TIMEOUT_MS);
-
-        fetch(COUNTER_URL, { cache: 'no-store' })
-          .then(function (res) {
-            if (!res.ok) throw new Error('counter ' + res.status);
-            return res.json();
-          })
-          .then(function (data) {
-            if (typeof data.n !== 'number') throw new Error('bad counter');
-            clearTimeout(timer);
-            load(data.n % 2);
-          })
-          .catch(function () {
-            clearTimeout(timer);
-            load(randomIndex());
-          });
-      })();
-    </script>
+    <script src="https://app.onlyganamos.app/embed/60558842-dad4-4781-8f55-65eaa428278e.js" data-cta-mode="solo-logica" async></script>
   </body>
 </html>
