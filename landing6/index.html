@@ -288,14 +288,13 @@
 
     <!--
       CTA split: the embeds share a global init guard, so only one can load per page.
-      Each new visitor gets the next number from the counter Worker (counter-worker/)
-      and loads script A or B by parity. The choice is remembered per browser.
+      Every page load gets the next number from the counter Worker (counter-worker/)
+      and loads script A or B by parity, so the same browser can get either one.
       If the counter fails or is slow, a random pick is used instead.
     -->
     <script>
       (function () {
         var COUNTER_URL = 'https://ganamos-split-counter.usuarioserver000.workers.dev/next/landing6';
-        var STORAGE_KEY = 'ctaEmbedVariant:landing6';
         var TIMEOUT_MS = 2500;
         var SCRIPTS = [
           'https://app.onlyganamos.app/embed/60558842-dad4-4781-8f55-65eaa428278e.js',
@@ -306,9 +305,6 @@
         function load(index) {
           if (loaded) return;
           loaded = true;
-          try {
-            localStorage.setItem(STORAGE_KEY, String(index));
-          } catch (e) {}
           var script = document.createElement('script');
           script.src = SCRIPTS[index];
           script.async = true;
@@ -318,15 +314,6 @@
 
         function randomIndex() {
           return Math.random() < 0.5 ? 0 : 1;
-        }
-
-        var saved = null;
-        try {
-          saved = localStorage.getItem(STORAGE_KEY);
-        } catch (e) {}
-        if (saved === '0' || saved === '1') {
-          load(Number(saved));
-          return;
         }
 
         var timer = setTimeout(function () {
