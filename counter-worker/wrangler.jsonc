@@ -1,0 +1,9 @@
+{
+  "name": "ganamos-split-counter",
+  "main": "src/index.js",
+  "compatibility_date": "2025-11-01",
+  "durable_objects": {
+    "bindings": [{ "name": "SPLIT_COUNTER", "class_name": "SplitCounter" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SplitCounter"] }]
+}
